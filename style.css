@@ -1,0 +1,190 @@
+/* baggrundsfarve til alle mine sider */
+body {
+  background: linear-gradient(to top, #fbdfa3, #feb47b);
+}
+
+/* Style til min header */
+header {
+  background: rgba(69, 65, 65, 0.2); /* gennemsigtig sort baggrund */
+  padding: 10px; /* boksen afstand på ydre */
+  backdrop-filter: blur(70px); /* Sløring bag headeren for glas-udseende */
+  -webkit-backdrop-filter: blur(70px); /* Virker på safari */
+  border-radius: 10px; /* Rundede hjørner for blødere look */
+}
+
+/* Hver ul-menu */
+header nav ul {
+  display: flex;
+  justify-content: center; /* Centrerer menupunkterne */
+  gap: 20px;
+  list-style: none;
+  padding: 5px;
+  margin: 0.5rem 2rem;
+}
+
+/* links i menu */
+header nav ul li a {
+  font-family: "IBM Plex Sans Condensed", sans-serif;
+  font-weight: 20;
+  text-decoration: none; /* Fjerner understregning */
+  color: rgb(255, 255, 255); /* Hvid tekstfarve */
+  font-weight: bold; /* tekstens vægt */
+  font-size: 1.2em; /* tekst størrelse */
+  padding: 10px 15px; /* omkring teksten */
+  border-radius: 5px; /* Gør hjørnerne let afrundede */
+  transition: background-color 0.5s, 0.5s; /* Glidende overgang ved hover */
+  background-color: #eeeeee24; /* Start med gennemsigtig baggrund */
+}
+
+/* FØRSTE SEKTION (TEKSTEN PEARL STUDIO) */
+.intro h1 {
+  font-family: "Zain", sans-serif;
+  font-weight: 900;
+  color: white; /* Hvid tekstfarve */
+  text-align: center; /* Centrerer teksten */
+  padding-top: 20vh; /* Placerer teksten midt i sektionen */
+  font-size: 10em; /* Stor tekst */
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7); /* Skaber kontrast med skygge */
+}
+/* FØRSTE SEKTION (BESKRIVELSE AF PEARL STUDIO) */
+.intro p {
+  font-family: "IBM Plex Sans Condensed", sans-serif;
+  font-weight: 200;
+  color: white; /* Hvid tekstfarve */
+  text-align: center; /* teksten er i midten */
+  font-size: 2em; /* Større tekst */
+  line-height: 1; /* Bedre læsbarhed */
+}
+/* MIN ANDEN SEKTION (BESKRIVELSE AF PRODUKTER) */
+/* GRIDS I MIN SEKTION 2 */
+.grid_1_1,
+.grid_1_2 {
+  border-radius: 10px; /* Rundede hjørner */
+  padding: 20px; /* Indvendig afstand */
+  text-align: center; /* Centrerer teksten */
+}
+/* BILLEDERNE */
+.grid_1_1 img,
+.grid_1_2 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Sikrer at billedet dækker hele området */
+  border-radius: 10px; /* Rundede hjørner på billederne */
+  border: 5px solid #563b2e; /* Brunt kant rundt om billederne */
+}
+.grid_1_1 p a,
+.grid_1_2 p a {
+  font-family: "IBM Plex Sans Condensed", sans-serif;
+  font-weight: 20;
+  color: white; /* Hvid tekstfarve */
+  font-size: 1.5em; /* Større tekst */
+  text-decoration: none; /* Fjerner understregning */
+  border-radius: 10px;
+  padding: 5px 5px; /* Indvendig afstand */
+  background-color: rgba(134, 147, 38, 0.2); /* Brunt baggrundsfarve */
+}
+
+/* Tekst over videoen i HOME- siden
+ */
+.tekst_ove_videoen {
+  font-family: "IBM Plex Sans Condensed", sans-serif;
+  font-weight: 200;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4); /* Skaber kontrast med skygge */
+  max-width: auto; /* Det kan hjælpe med at styre tekstens bredde */
+  text-align: center; /* Centrerer teksten inde i elementet */
+}
+
+/* (VIDEOEN) */
+.videoen video {
+  max-width: 100%; /* Sikrer at videoen ikke overskrider containerens bredde */
+  border-radius: 10px; /* Rundede hjørner på videoen */
+}
+
+/* MIN FJERDE SEKTION (frugt) */
+.fruits {
+  display: flex;
+  justify-content: center; /* Vandret centreret */
+  align-items: center; /* Vertikalt centreret */
+  height: 100vh; /* F.eks. hele viewport højden */
+}
+
+.tekst_over_fruits {
+  font-family: "IBM Plex Sans Condensed", sans-serif;
+  font-weight: 200;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7); /* Skaber kontrast med skygge */
+  max-width: auto; /* Det kan hjælpe med at styre tekstens bredde */
+  text-align: center; /* Centrerer teksten inde i elementet */
+  color: white; /* Hvid tekstfarve */
+  font-size: 3em; /* Større tekst */
+  background-color: rgba(0, 0, 0, 0.5); /* Halvgennemsigtig sort baggrund */
+  padding: 20px; /* Indvendig afstand */
+  border-radius: 10px; /* Rundede hjørner */
+}
+
+/* FOOTER */
+footer {
+  text-align: center; /* Centrerer teksten */
+  padding: 10px; /* Indvendig afstand */
+  background-color: rgba(69, 65, 65, 0.2); /* Gennemsigtig sort baggrund */
+  backdrop-filter: blur(70px); /* Sløring bag footer for glas-udseende */
+  -webkit-backdrop-filter: blur(70px); /* Virker på safari */
+  border-radius: 10px; /* Rundede hjørner for blødere look */
+  margin-top: 20px; /* Afstand over footeren */
+  color: white; /* Hvid tekstfarve */
+  font-size: 1em; /* Normal tekststørrelse */
+}
+/* BILLEDERNE I PRODUKT SIDEN */
+.grid_2_1_1_1 img {
+  width: 100%; /* Billedets bredde */
+  height: 100%; /* Billedets højde */
+  object-fit: cover; /* Sikrer at billedet dækker hele området */
+  border-radius: 10px; /* Rundede hjørner på billederne */
+  border: 5px solid #563b2e; /* Brunt kant rundt om billederne */
+}
+
+/* BILLEDET I PRODUKTSIDEN */
+.baggrundsbillede {
+  background-image: url(photos/produkter/img_bagground.png);
+  background-position: center; /* Centrerer billedet */
+  background-size: cover; /* Dækker hele sektionen */
+  height: 50vh; /* Fast højde for sektionen */
+}
+/* TEKSTEN I PRODUKTSIDEN MED BILLEDET */
+.baggrundsbillede h2 {
+  font-family: "IBM Plex Sans Condensed", sans-serif;
+  font-weight: 200;
+  color: white; /* Hvid tekstfarve */
+  text-align: center; /* Centrerer teksten */
+  font-size: 2em; /* Stor tekst */
+  padding-top: 15vh; /* Placerer teksten midt i sektionen */
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7); /* Skaber kontrast med skygge */
+}
+
+/* INTRO TEKTSTEN I PRODUKTSIDEN */
+.intro_products h1 {
+  font-family: "Zain", sans-serif;
+  font-weight: 900;
+  color: white;
+  text-align: center;
+  padding-top: 5vh; /* Placerer teksten midt i sektionen */
+  font-size: 5em;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7); /* kontrast med skygge */
+}
+/* BAGGRUNDSBILLEDET I HEAL YOUR GUT */
+.intro_products {
+  font-family: "Zain", sans-serif;
+  font-weight: 900;
+  background-image: url(photos/Forside/img_girlwater.webp);
+  background-position: center; /* Centrerer billedet */
+  background-size: cover; /* Dækker hele sektionen */
+  margin-bottom: 40px;
+}
+
+/* P I HEAL YOUR GUT */
+.intro_products p {
+  font-family: "IBM Plex Sans Condensed", sans-serif;
+  font-weight: 200;
+  color: white;
+  text-align: center;
+  font-size: 1.5em;
+}

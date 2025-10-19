@@ -1,0 +1,69 @@
+@media (max-width: 768px) {
+  main {
+    grid-template-columns: 1fr; /* 1 kolonne på små skærme */
+    padding: 10px; /* Indvendig afstand */
+    gap: 10px; /* Afstand mellem elementer */
+    grid-template-rows: auto; /* Automatisk højde for rækker */
+  }
+}
+main {
+  display: grid;
+  max-width: auto; /* Maksimal bredde for layoutet */
+}
+
+/* LAYOUT TIL MIN MENU */
+header ul {
+  display: flex; /* Fleksbox-container */
+  justify-content: center;
+  gap: 20px; /* afstand mellem punkterne */
+  list-style: none; /* Fjerner punkterne */
+  padding: 0;
+  margin: 0;
+}
+/* Min første intro-sektion*/
+.intro {
+  background-image: url(photos/Forside/img_girlwater.webp);
+  background-position: center; /* Centrerer billedet */
+  background-size: cover; /* Dækker hele sektionen */
+  height: 100vh; /* Fast højde for sektionen */
+}
+/* MIN ANDEN SEKTION (BESKRIVELSE AF PRODUKTER) */
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* To kolonner er lige brede */
+  gap: 20px; /* Afstand mellem rækker og kolonner */
+  padding: 50px; /* Indvendig afstand */
+  margin: 50px; /*  ydre afstand */
+}
+/* MIN TREDJE SEKTION (TEKSTEN FØR VIDEOEN) */
+.tekst_ove_videoen {
+  text-align: center; /* Centrerer teksten */
+  font-size: 2em; /* Større tekst */
+  margin: 40px 20px; /* Afstand omkring teksten */
+}
+/* (VIDEOEN) */
+.videoen {
+  text-align: center; /* Centrerer videoen */
+  margin: 10px 10px; /* Afstand omkring videoen */
+}
+
+/* MIN FJERDE SEKTION (frugten) */
+.fruits {
+  background-image: url(photos/Forside/img_fruits.webp);
+  background-position: center; /* Centrerer billedet */
+  background-size: cover; /* Dækker hele sektionen */
+  height: 100vh; /* Fast højde for sektionen */
+}
+/* MIN ANDEN SIDE PRODUKTER */
+.grid_2_1_1_1 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 kolonner */
+  gap: 20px; /* afstand mellem billederne, kan justeres */
+  text-align: center; /* centrer teksten under billederne */
+}
+
+.grid_2_1_1_1 div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
